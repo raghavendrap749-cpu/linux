@@ -1,0 +1,128 @@
+Date:10/03/2026-class-8
+.................
+Task:
+1. What is diff between sed and grep command
+2. How to delete the pattern only in 4th line and 7th line in a closed file?
+3. How to remove blank lines using sed command?
+4. How to delete the lines where the pattern is present using sed command?
+
+..............................
+
+SED (streaming editor)
+
+sed command is used to perform search,replace,delete etc without opening the file
+
+.............................
+
+How to search and replace the pattern in a closed file?
+
+sed 's/<search-pattern>/<return-pattern>/' <file-name>
+
+above command will search and replace only the 1st occurance in each line
+
+or
+
+sed 's/<search-pattern>/<return-pattern>/1' <file-name>
+
+Note: It will not save the content of original file after execution of command
+
+..................................
+
+sed 's/<search-pattern>/<return-pattern>/g' <file-name>
+
+Above command will search and replace all the occurance in each line
+
+.....................................
+
+How to save the content in a file (original) after execution of sed command
+
+sed -i 's/<search-pattern>/<return-pattern>/g' <file-name>
+
+..........................................
+
+sed 's/<search-pattern>/<return-pattern>/2' <file-name>
+
+Above command will search and replace only 2nd occurance in each line
+
+..............................
+
+
+sed 's/<search-pattern>/<return-pattern>/5' <file-name>
+
+Above command will search and replace only 5th occurance in each line
+
+..............................
+
+How to search and replace the pattern in 5th line (only 2nd occurance)
+
+sed '5s/<search-pattern>/<return-pattern>/2' <file-name>
+
+..........................................
+
+How to search and replace the pattern in 2nd line (only 3rd occurance) and save the file
+
+sed -i '2s/<search-pattern>/<return-pattern>/3' <file-name>
+
+..........................................
+
+How to search and replace the pattern in 2nd line to 6th line all the occurances
+
+sed '2,6s/<search-pattern>/<return-pattern>/g' <file-name>
+
+..........................
+
+How to search and replace the pattern from 6th line to last line (all the occurance)
+
+sed '6,$s/<search-pattern>/<return-pattern>/g' <file-name>
+
+..............................
+
+How to search and replace only 6th occurance in a whole file
+
+sed -z 's/<search-pattern>/<return-pattern>/6' <file-name>
+
+..............................
+
+How to search and replace only 6th occurance case insensitive pattern in a whole file
+
+sed -z 's/<search-pattern>/<return-pattern>/6I' <file-name>
+
+..............................
+
+How to print the 3rd line content of a closed file
+sed -n '3p' rk.txt
+
+...............
+How to print the 6th line content of a closed file
+sed -n '6p' rk.txt
+
+......................
+How to print the 3rd line to 6th line content of a closed file
+sed -n '3,6p' rk.txt
+
+...........................
+
+How to print the 3rd line to last line content of a closed file
+sed -n '3,$p' rk.txt
+
+........................................
+
+How to delte 5th line of a closed file?
+
+sed '4d' <file-name>
+
+..........................
+
+How to delte 5th line of a closed file and save the content
+
+sed -i '4d' <file-name>
+
+..........................
+
+How to search and replace multiple pattern?
+
+sed -e 's/<search-pattern>/<return-pattern/g' -e 's/<search-pattern>/<return-pattern/g' <file-name>
+
+ex: sed -e 's/good/rk/g' -e 's/hello/abcd/g' rk.txt
+......................
+

@@ -1,0 +1,100 @@
+Date:14/03/2026 --- class-->12
+..................................
+Task:
+1. Find all the files which are greater than 4kb and delete it
+2. Find all the files with .txt and change the permission to 777
+3. Find all the files in pwd, but search only up to a maximum depth of 2 levels.
+   hint find . -maxdepth 2 -type f
+ 
+...............................
+
+Find .  or find <path>
+
+ABove command will display all empty and non empty files,dir's,links in pwd/path specified
+
+.............................
+
+find . -perm 777
+
+Above command will display all files/dirs/links having 777 permission
+
+...........................
+
+find . -type f -perm 777
+
+Above command will display all files 777 permission
+
+...........................
+
+-cmin: created min
+-mmin: modified min
+-amin: accessed min
+
+find . -cmin +10
+
+ABove command will display all the files,dir's,links which are created 10 min ago
+
+................................
+
+find . -cmin -10
+
+ABove command will display all the files,dir's,links which are created within 10 min
+
+........................
+
+find . -cmin 10
+
+ABove command will display all the files,dir's,links which are created exactly at 10 min
+
+................................
+
+find . -type f -cmin -5
+
+ABove command will display all the files which are created within 5 min
+
+.....................
+
+find . -type f -mmin -2
+
+ABove command will display all the files which are modified within 2 min
+
+...............................
+
+How to find files/dirs/links based on size?
+
+1kb= 1024 bytes
+
+c = bytes      -size +20c   larger than 20bytes
+k = kilobytes  -size +10k   larger than 10kb
+M = Megabytes  -size  +10M  Larger than 10 MB
+G = Gigabyte   -size -2G    Less than 2GB
+b = bytes      512-byte -size  +4b    larger than 4 *512 bytes = 2kb
+w = 2 byte words  -size +100w  larger than 200 bytes (100*2)
+
+find . -type f -size +2k
+
+Above command will display all the files which are greater than 2kb in pwd
+
+.....................
+
+find . -type d -size -2k
+
+Above command will display all the dir's which are less than 2kb in pwd
+
+.....................
+
+find . -type d -size -200c
+Above command will display all the dir which are les than 200 bytes
+
+............................
+
+find . -type f -size +2k -size -4k
+
+Above command will display all the files which are  greater than 2kb and less than 4kb
+
+..........................
+
+find . \(type f -o -type d\) -size +200k
+
+..................
+

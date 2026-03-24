@@ -1,0 +1,96 @@
+Date:03/03/2026 - Class->2
+..................................
+task:
+
+1. How do you copy multiple files at once from one location to another location?
+2. What happens if the destination file already exists while copying a file ?
+3. How do you move all .txt files to another directory?
+...............................
+Types of commands
+
+1)Internal Command
+2)External command
+
+Internal command: Commands which are built in linux OS
+   Ex: mkdir cd etc
+   
+External command: Commands which should be installed or added to a linux environment
+   Ex: tree
+   
+How to install external command?
+
+sudo apt-get install <command -name>
+ex: sudo apt-get install tree
+
+sudo -super user do / root user
+ where it allows the admin permissions
+..................................................
+
+ls:
+
+ls command is used to display the list of files and dir's in a PWD
+
+ls -l: This command will display the list of files/dir's in a PWD in long format
+       with full details like permissions,size,modeified etc
+
+ls -lt:This command will display the content in long format along with modification time (latest to oldest)
+
+ls -lrt:This command will display the content in long format along with modification time (oldest to latest)
+
+ls -a: It is used to display all the hidden files (files which are starting with .)
+.................................................
+Uname: (user name)
+
+Uname command is used to diplay the name of operating system
+
+..........................
+who command:
+
+This command will display the current user along with last sytem boot time and date
+
+...........................
+whoami
+
+This command will display the current user
+.....................
+
+mv(move) command:
+
+mv command is used to move or rename files and dir's
+
+Syntax: mv <source> <destination>
+
+How to rename a file?
+
+mv <file1> <file2>
+
+ex: mv rk.txt rk123.txt
+
+Above command will rename the file rk.txt to rk123.txt
+
+How to move file to a diff location ?
+
+mv <file-name> <destination path>
+
+ex 1: mv /home/oem/batch13/abc.txt /home/oem/batch13/xyz
+ex 2: mv /home/oem/batch13/abc123.txt .
+
+. = pwd <present working dir>
+
+........................................
+
+Cp (copy ) command
+
+Cp command is used to copy a files/dir's from one location to another location
+
+Syntax: cp <source-path> <destination-path>
+
+
+cp <source/file-path> .
+
+
+How to copy a dir and its content from one location to another location?
+cp -r <source> <destination>
+
+
+...........................................

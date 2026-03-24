@@ -1,0 +1,112 @@
+Date:06/03/2026 --> Class 5
+........................ 
+Task: 
+1. How to fetch only first and last line of a file using head a tail
+2. What is the use of below command
+   head file1.txt file2.txt file3.txt
+3. How can you suppress file headers when using multiple files?
+   hint: head -q file1.txt file2.txt
+4. How do you print all lines except the last 10 lines of a file?
+
+......................................
+
+How to search the patternin vi editor in fwd direction?
+
+esc/<pattern>
+
+Then press enter, and then click on n for next patterns
+
+How to search the pattern in vi editor in bwd direction?
+
+esc?<pattern>
+
+Then press enter, and then click on n for next patterns
+
+...........................................
+
+Head command
+
+Head command is used to display the first 10 lines of a file on the terminal
+
+synatx: head <file-name>
+
+How to display the first n lines of a file on the terminal
+
+Synatx:head -n <file-name>
+
+ex: head -40 class3.txt
+
+Above command will display the first 40 lines of a file class3.txt on the terminal
+
+..................................
+
+Tail command
+
+Tail command is used to display the last 10 lines of a file on the terminal
+
+synatx: tail <file-name>
+
+How to display thelast n lines of a file on the terminal
+
+Synatx:tail -n <file-name>
+
+ex: tail -15 class3.txt
+
+Above command will display the last 15 lines of a file class3.txt on the terminal
+
+..................................
+
+Pipe operator (| )
+
+It is used to connect the output of one command to the input of another command
+
+synatx: <command 1> | <command 2>
+
+Ex: head <file-name> | tail -1
+
+Above command will display 10 line on the terminal
+
+Ex: head -20 <file-name> | tail -5
+
+Above command will display 16th to 20th line on the terminal
+
+Ex: head <file-name> | head -1
+
+Above command will dispplay first line on the terminal
+
+Ex: head -9 <file-name> | tail -1
+
+Above command will display 9th line on the terminal
+
+Ex: head -12 <file-name> | tail -8
+
+Above command will display 5th line to 12th  line on the terminal
+
+ex: cat class3.txt | tail -2
+
+Above command will display last 2 lines of class3.txt on the terminal
+
+................................
+
+Tee command
+
+Tee command is used with pipe operator which is used to read the input
+and copy to one or more files
+
+Synatx: <command 1> | tee <file-name>
+
+ex: cat xyz.txt | tee abc.txt
+
+Above command will replace the content of abc.txt with xyz.txt
+
+ex: ls | tee abc.txt
+
+Above command will move the ls output content to abc.txt
+
+ex: tail -5 abc.txt | tee rk.txt
+
+Above command will move last 5 lines of abc.txt to rk.txt
+
+...........................
+
+

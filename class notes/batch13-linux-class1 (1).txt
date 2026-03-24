@@ -1,0 +1,216 @@
+Date:02/03/2023 - Class 1
+.......................................
+
+How to create a file?
+
+Touch command is used to create file
+
+Syntax: touch <file-name>
+
+This command will create an empty file
+
+..................................
+How to create a multiple files using touch command
+
+Syntax: touch <file1_name> <file2-name> <file3-name>
+
+.................................
+How to delete a file?
+
+Syntax: rm <file-name>
+
+........................
+How to delete a multiple files
+
+synatx: rm <file1> <file2> <file3>
+
+......................................
+
+How to create a dir?
+
+Syntax: mkdir <dir-name>
+
+..........................
+
+How to create a multiple dir's?
+
+syntax: mkdir <dir1> <dir2> <dir3>
+
+..................................
+
+How to create a dir inside a dir?
+
+syntax: mkdir dirabc/dirxyz
+
+Above command will create dirxyz inside the dirabc
+
+Note: If we dont have parent dir and if we want to create a parent dir
+      and child dir inside a parent dir then -p option should be used
+      
+Synatx: mkdir -p <parentdir>/<childdir>
+
+..........................................
+
+Tree command
+
+Tree command  is used to display the content of present working dir (pwd) in
+a tree like format
+.........................
+
+How to delete a dir?
+
+synatx: rmdir <dir-name>
+
+...............................
+
+How to delete a dir and its content recursively?
+
+Synatx: rm -r <dir-name>
+...........................
+
+ls (list)
+
+It will display the files and dir's in a pwd
+
+...........................
+
+cd : change directory
+
+It is used to navigate to a given dir
+
+synatx: cd <dir-name>
+........................................
+
+How to go back to previous dir?
+
+synatx: cd ..
+
+How to go back to 2 dir's
+
+synatx: cd ../..
+................................
+
+History
+
+This command is used to display all the previous exected commands
+
+........................................
+
+Date command:
+
+date command is used to display the current susytems date and time
+
+synatx: date
+
+.......................................
+
+I i want to check the details of any command then use -- help option
+
+ex: mkdir --help
+...............................
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
